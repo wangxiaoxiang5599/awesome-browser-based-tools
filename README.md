@@ -66,6 +66,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [CodePen](https://codepen.io/) - Frontend playground for HTML, CSS, and JavaScript experiments.
 - [JSFiddle](https://jsfiddle.net/) - Lightweight online editor for testing JavaScript, CSS, and HTML snippets.
 - [Regex101](https://regex101.com/) - Regular expression tester with explanations, examples, and flavor support.
+- [Online Ctrl+H — Replace Text Tool](https://ctrlh.pages.dev/) - A free, private, no-signup find & replace tool that runs entirely in your browser — with regex, match case, whole word, per-line mode, and prefix/suffix/infix transforms. `local-first`
 - [Bundlephobia](https://bundlephobia.com/) - Analyze npm package size impact before installing a dependency.
 - [Can I use](https://caniuse.com/) - Browser support tables for modern web platform features.
 - [Mermaid Live Editor](https://mermaid.live/) - Create and preview Mermaid diagrams directly in the browser. `open-source`
