@@ -82,6 +82,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [Haikei](https://haikei.app/) - Generate SVG backgrounds, blobs, waves, and other visual assets.
 - [Iconify](https://icon-sets.iconify.design/) - Search thousands of icon sets from one browser interface. `open-source`
 - [Heroicons](https://heroicons.com/) - Beautiful hand-crafted SVG icons by the Tailwind CSS team. `open-source`
+- [2qrcode](https://2qrcode.com/) - Create 88 types of static QR codes locally in the browser, with logo, frame, batch and print-size tools. `local-first` `privacy-first`
 
 ## Writing and Documentation
 
